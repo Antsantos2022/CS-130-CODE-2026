@@ -20,7 +20,7 @@
 
 ## Does Your College Major Reflect Your Salary?
 
-![Median Salary by Major](./images/salary-over-tome.png)
+![Median Salary by Major](./images/salary-over-time.png)
 *Figure 2: Median salary by major from 1993 to 2015.*
 
 - This graph focuses more on the median salaries of all of the college majors in the dataset. It shows how earnings changed between the years; we can use this graph to compare salary differences and influence future graduates.
