@@ -20,7 +20,7 @@
 
 ## Does Your College Major Reflect Your Salary?
 
-![Median Salary by Major](./images/salary-over-time.png)
+![Median Salary by Major](./images/salary-over-tome.png)
 *Figure 2: Median salary by major from 1993 to 2015.*
 
 - This graph focuses more on the median salaries of all of the college majors in the dataset. It shows how earnings changed between the years; we can use this graph to compare salary differences and influence future graduates.
@@ -32,7 +32,7 @@
 
 ## Employment Opportunities?
 
-![Employment Rate by Major](/.images/employment-over-times.png)
+![Employment Rate by Major](/.images/employment-over-time.png)
 *Figure 3: Employment rate by major.*
 
 - This graph revealed an interesting pattern. Different majors led the employment rankings during different years. For example, Biological Sciences had the highest employment rate in 1993 at 97.95%, while Civil Engineering led in 1999 at 99.21%.
